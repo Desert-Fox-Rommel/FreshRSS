@@ -139,7 +139,7 @@ sudo chown www-data:www-data -R .
 # Publier FreshRSS dans votre répertoire HTML public
 [ ! -e "/var/www/html/FreshRSS" ] && sudo ln -s /usr/share/FreshRSS/p /var/www/html/FreshRSS || echo "/var/www/html/FreshRSS existe déjà"
 # Naviguez vers http://example.net/FreshRSS pour terminer l’installation
-# (Si vous le faite depuis localhost, vous pourrez avoir à ajuster le réglage de votre adresse publique)
+# (Si vous le faite depuis localhost, vous pourrez avoir à ajuster le réglage de votre addresse publique)
 # ou utilisez l’interface en ligne de commande
 
 # Mettre à jour FreshRSS vers une nouvelle version par git
